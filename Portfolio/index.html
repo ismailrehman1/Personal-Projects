@@ -8,7 +8,7 @@
     <meta name="description" content="Muhammad Ismail is a Full Stack Engineer in New York building web apps with JavaScript, Node.js, Express, MongoDB and EJS.">
     <meta name="author" content="Muhammad Ismail">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#f3e8d4">
+    <meta name="theme-color" content="#f6eee2">
     <link rel="canonical" href="https://ismailrehman.netlify.app/">
 
     <!-- Open Graph, for link previews -->
@@ -18,10 +18,10 @@
     <meta property="og:url" content="https://ismailrehman.netlify.app/">
     <meta property="og:image" content="https://ismailrehman.netlify.app/images/professional.jpg">
 
-    <!-- Fonts: Unbounded for headings, DM Sans for reading, Space Mono for code bits -->
+    <!-- Fonts: Bricolage Grotesque for headings, DM Sans for reading, JetBrains Mono for code bits -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/main.css">
 
@@ -42,8 +42,7 @@
         <div class="container nav-bar">
 
             <a href="#home" class="logo" aria-label="Muhammad Ismail, back to top">
-                <span class="logo-mark">MI</span>
-                <span class="logo-text">muhammad<span class="logo-dot">.</span>ismail</span>
+                <span class="logo-bracket">&lt;</span>MI<span class="logo-slash"> /</span><span class="logo-bracket">&gt;</span><span class="logo-spark" aria-hidden="true">&#10022;</span>
             </a>
 
             <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation">
@@ -56,8 +55,8 @@
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-                <a href="assets/Ismail-Rehman-Resume.pdf" class="nav-resume" target="_blank" rel="noopener noreferrer">Resume</a>
+                <a href="assets/Ismail-Rehman-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+                <a href="#contact" class="nav-cta">Contact</a>
             </nav>
 
         </div>
@@ -71,147 +70,109 @@
             <div class="container hero-grid">
 
                 <div class="hero-text">
-                    <p class="hero-prompt"><span class="prompt-symbol">&gt;</span> hello world, I'm</p>
+                    <p class="eyebrow">Full Stack Engineer &middot; Node.js &middot; MongoDB</p>
 
-                    <h1 class="hero-title">Muhammad Ismail</h1>
-
-                    <p class="hero-role">
-                        <span class="sparkle" aria-hidden="true">&#10022;</span>
-                        Full Stack Engineer
-                        <span class="sparkle sparkle-olive" aria-hidden="true">&#10022;</span>
-                    </p>
+                    <h1 class="hero-title">
+                        Hi, I'm Muhammad Ismail.
+                        I build <span class="underline">full stack</span> web apps.
+                    </h1>
 
                     <p class="hero-intro">
-                        I build web apps end to end with JavaScript, Node.js,
-                        Express and MongoDB. Database, routes, and the page
-                        you actually click around on. I'm based in New York,
-                        and I like shipping things people can use right away.
+                        JavaScript, Node.js, Express and MongoDB, from the
+                        database and routes to the page you actually click
+                        around on. I like shipping things people can use right away.
                     </p>
 
+                    <p class="status-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Based in New York and studying with Resilient Coders.
+                    </p>
+
+                    <p class="hero-links">
+                        <a href="https://github.com/ismailrehman1" class="text-link" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&#8599;</span></a>
+                        <a href="https://www.linkedin.com/in/ismail-rehman/" class="text-link" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+                    </p>
+                </div>
+
+                <aside class="hero-card reveal" aria-label="Start here">
+                    <span class="tape" aria-hidden="true"></span>
+                    <p class="eyebrow eyebrow-light">Start here</p>
+                    <h2 class="hero-card-title">See the apps, client sites, and code behind my work.</h2>
                     <div class="button-row">
-                        <a href="#projects" class="button button-primary">View Projects</a>
-                        <a href="https://github.com/ismailrehman1" class="button button-glossy" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="https://www.linkedin.com/in/ismail-rehman/" class="button button-glossy" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <a href="assets/Ismail-Rehman-Resume.pdf" class="button button-glossy" target="_blank" rel="noopener noreferrer">Resume</a>
+                        <a href="#projects" class="button button-mustard">View Projects</a>
+                        <a href="assets/Ismail-Rehman-Resume.pdf" class="button button-ghost" target="_blank" rel="noopener noreferrer">View Resume</a>
                     </div>
-                </div>
-
-                <!-- Two overlapping desktop windows: a photo and a little code profile -->
-                <div class="hero-desktop">
-
-                    <div class="window window-photo reveal">
-                        <div class="window-bar">
-                            <span class="window-title">profile.jpg</span>
-                            <span class="window-buttons" aria-hidden="true">
-                                <span class="window-btn">_</span>
-                                <span class="window-btn">&#9633;</span>
-                                <span class="window-btn">&#215;</span>
-                            </span>
-                        </div>
-                        <img src="images/ismail-headshot.jpg" alt="Portrait of Muhammad Ismail in a navy blazer" width="640" height="640">
-                    </div>
-
-                    <div class="window window-code reveal">
-                        <div class="window-bar window-bar-dark">
-                            <span class="window-title">engineer.js</span>
-                            <span class="window-buttons" aria-hidden="true">
-                                <span class="window-btn">_</span>
-                                <span class="window-btn">&#9633;</span>
-                                <span class="window-btn">&#215;</span>
-                            </span>
-                        </div>
-<pre class="code-block"><code><span class="code-key">const</span> engineer = {
-  name: <span class="code-string">"Muhammad Ismail"</span>,
-  title: <span class="code-string">"Full Stack Engineer"</span>,
-  basedIn: <span class="code-string">"New York"</span>,
-  stack: [<span class="code-string">"JavaScript"</span>, <span class="code-string">"Node.js"</span>,
-          <span class="code-string">"Express"</span>, <span class="code-string">"MongoDB"</span>, <span class="code-string">"EJS"</span>],
-  studyingWith: <span class="code-string">"Resilient Coders"</span>
-};</code></pre>
-                    </div>
-
-                    <span class="sparkle sparkle-big sparkle-one" aria-hidden="true">&#10022;</span>
-                    <span class="sparkle sparkle-big sparkle-two" aria-hidden="true">&#10022;</span>
-
-                </div>
+                </aside>
 
             </div>
         </section>
 
 
-        <!-- Scrolling stack ticker. The second list is a copy so the loop looks seamless -->
-        <div class="ticker" aria-label="Tech I work with">
-            <div class="ticker-track">
-                <ul class="ticker-list">
-                    <li>JavaScript</li>
-                    <li>Node.js</li>
-                    <li>Express</li>
-                    <li>MongoDB</li>
-                    <li>EJS</li>
-                    <li>REST APIs</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Git</li>
-                </ul>
-                <ul class="ticker-list" aria-hidden="true">
-                    <li>JavaScript</li>
-                    <li>Node.js</li>
-                    <li>Express</li>
-                    <li>MongoDB</li>
-                    <li>EJS</li>
-                    <li>REST APIs</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Git</li>
-                </ul>
+        <!-- Social strip. The second list is a copy so the scroll loops without a gap -->
+        <section class="social-strip" aria-labelledby="social-title">
+            <h2 class="social-title" id="social-title">Find me online</h2>
+            <div class="marquee">
+                <div class="marquee-track">
+                    <ul class="marquee-list">
+                        <li><a href="https://github.com/ismailrehman1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li class="marquee-spark" aria-hidden="true">&#10022;</li>
+                        <li><a href="https://www.linkedin.com/in/ismail-rehman/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li class="marquee-spark" aria-hidden="true">&#10022;</li>
+                        <li><a href="https://x.com/ismailrehm32250" target="_blank" rel="noopener noreferrer">X</a></li>
+                        <li class="marquee-spark" aria-hidden="true">&#10022;</li>
+                        <li><a href="mailto:ismailrehman01@gmail.com">Email</a></li>
+                        <li class="marquee-spark" aria-hidden="true">&#10022;</li>
+                        <li><a href="assets/Ismail-Rehman-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+                        <li class="marquee-spark" aria-hidden="true">&#10022;</li>
+                    </ul>
+                    <ul class="marquee-list" aria-hidden="true">
+                        <li><a href="https://github.com/ismailrehman1" tabindex="-1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li class="marquee-spark">&#10022;</li>
+                        <li><a href="https://www.linkedin.com/in/ismail-rehman/" tabindex="-1" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li class="marquee-spark">&#10022;</li>
+                        <li><a href="https://x.com/ismailrehm32250" tabindex="-1" target="_blank" rel="noopener noreferrer">X</a></li>
+                        <li class="marquee-spark">&#10022;</li>
+                        <li><a href="mailto:ismailrehman01@gmail.com" tabindex="-1">Email</a></li>
+                        <li class="marquee-spark">&#10022;</li>
+                        <li><a href="assets/Ismail-Rehman-Resume.pdf" tabindex="-1" target="_blank" rel="noopener noreferrer">Resume</a></li>
+                        <li class="marquee-spark">&#10022;</li>
+                    </ul>
+                </div>
             </div>
-        </div>
+        </section>
 
 
         <!-- About -->
-        <section class="section" id="about">
+        <section class="section section-light" id="about">
             <div class="container about-grid">
 
-                <div class="section-heading reveal">
-                    <p class="section-label">// about</p>
-                    <h2>I like building things people actually use.</h2>
-                </div>
+                <figure class="photo-frame reveal">
+                    <span class="tape tape-photo" aria-hidden="true"></span>
+                    <img src="images/ismail-headshot.jpg" alt="Portrait of Muhammad Ismail in a navy blazer" width="640" height="640">
+                    <figcaption>Muhammad Ismail, New York</figcaption>
+                </figure>
 
-                <div class="window reveal">
-                    <div class="window-bar">
-                        <span class="window-title">README.md</span>
-                        <span class="window-buttons" aria-hidden="true">
-                            <span class="window-btn">_</span>
-                            <span class="window-btn">&#9633;</span>
-                            <span class="window-btn">&#215;</span>
-                        </span>
-                    </div>
-                    <div class="window-body about-text">
-                        <p class="about-lead">
-                            I'm a Full Stack Engineer who enjoys taking an idea
-                            all the way from a blank folder to a live link.
-                        </p>
-                        <p>
-                            Most of what I build runs on Node.js and Express with
-                            MongoDB behind it, rendered with EJS or plain
-                            JavaScript on the front. I've shipped apps with secure
-                            logins, full CRUD, and data models that check every
-                            entry before it's saved.
-                        </p>
-                        <p>
-                            Right now I'm studying with Resilient Coders and
-                            practicing on Codewars every day to keep my problem
-                            solving sharp. I also build sites for real clients,
-                            from the first call to launch.
-                        </p>
-
-                        <ul class="badge-row" aria-label="Quick facts">
-                            <li class="badge badge-mustard">Studying with Resilient Coders</li>
-                            <li class="badge badge-sage">Daily Codewars practice</li>
-                            <li class="badge badge-clay">Client work</li>
-                            <li class="badge badge-mustard">Based in New York</li>
-                        </ul>
-                    </div>
+                <div class="about-text reveal">
+                    <p class="eyebrow">About me</p>
+                    <h2 class="section-title">I like building things <span class="underline">people actually use.</span></h2>
+                    <p class="about-lead">
+                        I'm a Full Stack Engineer who enjoys taking an idea
+                        all the way from a blank folder to a live link.
+                    </p>
+                    <p>
+                        Most of what I build runs on Node.js and Express with
+                        MongoDB behind it, rendered with EJS or plain
+                        JavaScript on the front. I've shipped apps with secure
+                        logins, full CRUD, and data models that check every
+                        entry before it's saved.
+                    </p>
+                    <p>
+                        Right now I'm studying with Resilient Coders and
+                        practicing on Codewars every day to keep my problem
+                        solving sharp. I also build sites for real clients,
+                        from the first call to launch.
+                    </p>
+                    <p class="code-note">// shipping from New York</p>
                 </div>
 
             </div>
@@ -219,62 +180,56 @@
 
 
         <!-- Skills -->
-        <section class="section section-alt" id="skills">
+        <section class="section" id="skills">
             <div class="container">
 
-                <div class="section-heading reveal">
-                    <p class="section-label">// skills</p>
-                    <h2>What I build with.</h2>
+                <div class="section-head reveal">
+                    <div>
+                        <p class="eyebrow">What I work with</p>
+                        <h2 class="section-title"><span class="title-spark" aria-hidden="true">&#10022;</span> My toolkit</h2>
+                    </div>
+                    <p class="code-note">// the stack behind every project</p>
                 </div>
 
                 <div class="skills-grid">
 
-                    <div class="window reveal">
-                        <div class="window-bar">
-                            <span class="window-title">frontend/</span>
-                        </div>
-                        <ul class="window-body tag-list">
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>JavaScript</li>
-                            <li>EJS</li>
-                            <li>Responsive layouts</li>
+                    <div class="skill-tile skill-tile-clay reveal">
+                        <h3>Frontend</h3>
+                        <ul class="icon-list">
+                            <li><img src="images/icons/html5.svg" alt="" width="34" height="34">HTML5</li>
+                            <li><img src="images/icons/css3.svg" alt="" width="34" height="34">CSS3</li>
+                            <li><img src="images/icons/javascript.svg" alt="" width="34" height="34">JavaScript</li>
+                            <li><span class="icon-text" aria-hidden="true">ejs</span>EJS</li>
                         </ul>
                     </div>
 
-                    <div class="window reveal">
-                        <div class="window-bar window-bar-olive">
-                            <span class="window-title">backend/</span>
-                        </div>
-                        <ul class="window-body tag-list">
-                            <li>Node.js</li>
-                            <li>Express</li>
-                            <li>REST APIs</li>
-                            <li>Passport auth</li>
+                    <div class="skill-tile skill-tile-sage reveal">
+                        <h3>Backend</h3>
+                        <ul class="icon-list">
+                            <li><img src="images/icons/nodejs.svg" alt="" width="34" height="34">Node.js</li>
+                            <li><img src="images/icons/express.svg" alt="" width="34" height="34">Express</li>
+                            <li><img src="images/icons/passport.svg" alt="" width="34" height="34">Passport</li>
+                            <li><span class="icon-text" aria-hidden="true">{ }</span>REST APIs</li>
                         </ul>
                     </div>
 
-                    <div class="window reveal">
-                        <div class="window-bar window-bar-dark">
-                            <span class="window-title">database/</span>
-                        </div>
-                        <ul class="window-body tag-list">
-                            <li>MongoDB</li>
-                            <li>Mongoose</li>
+                    <div class="skill-tile skill-tile-mustard reveal">
+                        <h3>Database</h3>
+                        <ul class="icon-list">
+                            <li><img src="images/icons/mongodb.svg" alt="" width="34" height="34">MongoDB</li>
+                            <li><img src="images/icons/mongoose.svg" alt="" width="34" height="34">Mongoose</li>
                         </ul>
                     </div>
 
-                    <div class="window reveal">
-                        <div class="window-bar">
-                            <span class="window-title">tools/</span>
-                        </div>
-                        <ul class="window-body tag-list">
-                            <li>Git</li>
-                            <li>GitHub</li>
-                            <li>Render</li>
-                            <li>Netlify</li>
-                            <li>Vercel</li>
-                            <li>Shopify</li>
+                    <div class="skill-tile skill-tile-sand reveal">
+                        <h3>Tools &amp; Deploy</h3>
+                        <ul class="icon-list">
+                            <li><img src="images/icons/git.svg" alt="" width="34" height="34">Git</li>
+                            <li><img src="images/icons/github.svg" alt="" width="34" height="34">GitHub</li>
+                            <li><img src="images/icons/netlify.svg" alt="" width="34" height="34">Netlify</li>
+                            <li><img src="images/icons/vercel.svg" alt="" width="34" height="34">Vercel</li>
+                            <li><span class="icon-text" aria-hidden="true">R</span>Render</li>
+                            <li><span class="icon-text" aria-hidden="true">S</span>Shopify</li>
                         </ul>
                     </div>
 
@@ -284,410 +239,259 @@
         </section>
 
 
-        <!-- Projects -->
-        <section class="section" id="projects">
+        <!-- Projects, group 1: fullstack apps -->
+        <section class="section section-light" id="projects">
             <div class="container">
 
-                <div class="section-heading reveal">
-                    <p class="section-label">// projects</p>
-                    <h2>Things I've built and shipped.</h2>
+                <div class="section-head reveal">
+                    <div>
+                        <p class="eyebrow">Selected work</p>
+                        <h2 class="section-title">Fullstack Apps</h2>
+                    </div>
+                    <a href="https://github.com/ismailrehman1" class="text-link" target="_blank" rel="noopener noreferrer">All repos on GitHub <span aria-hidden="true">&#8599;</span></a>
                 </div>
 
+                <div class="project-grid project-grid-two">
 
-                <!-- Group 1: fullstack apps -->
-                <div class="project-group">
-                    <div class="group-heading reveal">
-                        <h3><span class="sparkle" aria-hidden="true">&#10022;</span> Fullstack applications</h3>
-                        <p>Live apps I built end to end, from the database and the API to the interface.</p>
-                    </div>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/hoops.jpg" alt="Hoops landing page with a court search bar and cards for NYC basketball courts" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Fullstack app</p>
+                            <h3>Hoops</h3>
+                            <p class="card-text">Find a real run before you leave the house. Hoops maps 550+ NYC basketball courts and shows live park traffic, from quiet to packed, using anonymous check-ins instead of tracking people.</p>
+                            <p class="card-stack">Node.js &middot; Express &middot; REST API &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://hoops-ismail.onrender.com" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Hoops</span> <span aria-hidden="true">&#8599;</span></a>
+                                <a href="https://github.com/ismailrehman1/Hoops-" class="text-link" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Hoops</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                    <div class="project-grid">
+                    <article class="project-card reveal">
+                        <div class="card-image card-image-dark">
+                            <img src="images/workout-log.jpg" alt="Workout Log landing page with the Gym Rat artwork and login links" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Fullstack app</p>
+                            <h3>Workout Log</h3>
+                            <p class="card-text">A workout tracker with secure login and full CRUD. A Mongoose data model validates every entry and calculates total training volume per session.</p>
+                            <p class="card-stack">Node.js &middot; Express &middot; MongoDB &middot; Mongoose &middot; Passport</p>
+                            <p class="card-links">
+                                <a href="https://workout-log-ismail.onrender.com" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Workout Log</span> <span aria-hidden="true">&#8599;</span></a>
+                                <a href="https://github.com/ismailrehman1/Workout-Log" class="text-link" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Workout Log</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar">
-                                <span class="window-title">hoops.app</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/hoops.jpg" alt="Hoops landing page with a court search bar and cards for NYC basketball courts" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Fullstack app</p>
-                                <h4>Hoops</h4>
-                                <p>Find a real run before you leave the house. Hoops maps 550+ NYC basketball courts and shows live park traffic, from quiet to packed, using anonymous check-ins instead of tracking people.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>Node.js</li>
-                                    <li>Express</li>
-                                    <li>REST API</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://hoops-ismail.onrender.com" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Hoops</span></a>
-                                    <a href="https://github.com/ismailrehman1/Hoops-" class="button button-small button-glossy" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Hoops</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/private-notes.jpg" alt="Private Notes landing page with a leather journal image and login and signup buttons" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Fullstack app</p>
+                            <h3>Private Notes</h3>
+                            <p class="card-text">A private journal with secure accounts. Every note carries a title, text, mood, and date, and every user only ever sees their own entries.</p>
+                            <p class="card-stack">Node.js &middot; Express &middot; MongoDB &middot; Passport &middot; EJS</p>
+                            <p class="card-links">
+                                <a href="https://private-notes-ismail.onrender.com" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Private Notes</span> <span aria-hidden="true">&#8599;</span></a>
+                                <a href="https://github.com/ismailrehman1/private-notes" class="text-link" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Private Notes</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar">
-                                <span class="window-title">workout-log.app</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image card-image-dark">
-                                <img src="images/workout-log.jpg" alt="Workout Log landing page with the Gym Rat artwork and login links" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Fullstack app</p>
-                                <h4>Workout Log</h4>
-                                <p>A workout tracker with secure login and full CRUD. A Mongoose data model validates every entry and calculates total training volume per session.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>Node.js</li>
-                                    <li>Express</li>
-                                    <li>MongoDB</li>
-                                    <li>Mongoose</li>
-                                    <li>Passport</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://workout-log-ismail.onrender.com" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Workout Log</span></a>
-                                    <a href="https://github.com/ismailrehman1/Workout-Log" class="button button-small button-glossy" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Workout Log</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/halal-eats.jpg" alt="Halal Eats page with a form to add a spot and a list of saved halal restaurants" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Fullstack app</p>
+                            <h3>Halal Eats</h3>
+                            <p class="card-text">A shared list of halal spots with full create, read, update, and delete, plus ratings. Built with Express and the native MongoDB driver.</p>
+                            <p class="card-stack">Node.js &middot; Express &middot; MongoDB &middot; EJS</p>
+                            <p class="card-links">
+                                <a href="https://halal-eats-ismail.onrender.com" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Halal Eats</span> <span aria-hidden="true">&#8599;</span></a>
+                                <a href="https://github.com/ismailrehman1/halal-eats" class="text-link" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Halal Eats</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar">
-                                <span class="window-title">private-notes.app</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/private-notes.jpg" alt="Private Notes landing page with a leather journal image and login and signup buttons" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Fullstack app</p>
-                                <h4>Private Notes</h4>
-                                <p>A private journal with secure accounts. Every note carries a title, text, mood, and date, and every user only ever sees their own entries.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>Node.js</li>
-                                    <li>Express</li>
-                                    <li>MongoDB</li>
-                                    <li>Passport</li>
-                                    <li>EJS</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://private-notes-ismail.onrender.com" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Private Notes</span></a>
-                                    <a href="https://github.com/ismailrehman1/private-notes" class="button button-small button-glossy" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Private Notes</span></a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="window project-card reveal">
-                            <div class="window-bar">
-                                <span class="window-title">halal-eats.app</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/halal-eats.jpg" alt="Halal Eats page with a form to add a spot and a list of saved halal restaurants" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Fullstack app</p>
-                                <h4>Halal Eats</h4>
-                                <p>A shared list of halal spots with full create, read, update, and delete, plus ratings. Built with Express and the native MongoDB driver.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>Node.js</li>
-                                    <li>Express</li>
-                                    <li>MongoDB</li>
-                                    <li>EJS</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://halal-eats-ismail.onrender.com" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Halal Eats</span></a>
-                                    <a href="https://github.com/ismailrehman1/halal-eats" class="button button-small button-glossy" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repo for Halal Eats</span></a>
-                                </div>
-                            </div>
-                        </article>
-
-                    </div>
                 </div>
 
+            </div>
+        </section>
 
-                <!-- Group 2: client work -->
-                <div class="project-group">
-                    <div class="group-heading reveal">
-                        <h3><span class="sparkle sparkle-olive" aria-hidden="true">&#10022;</span> Client work</h3>
-                        <p>Sites I built for real clients, from the first call to launch.</p>
+
+        <!-- Projects, group 2: client work -->
+        <section class="section section-clay" id="client-work">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <div>
+                        <p class="eyebrow">Real clients</p>
+                        <h2 class="section-title">Client Work</h2>
                     </div>
-
-                    <div class="project-grid project-grid-three">
-
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-olive">
-                                <span class="window-title">sunnahway.shop</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image card-placeholder" role="img" aria-label="SunnahWay placeholder, the store is not live yet">
-                                <span class="placeholder-name">SunnahWay</span>
-                                <span class="placeholder-note">Not live yet</span>
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type card-type-client">Client &middot; Shopify store</p>
-                                <h4>SunnahWay</h4>
-                                <p>A Shopify store I'm building for a client and getting ready for launch.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>Shopify</li>
-                                </ul>
-                            </div>
-                        </article>
-
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-olive">
-                                <span class="window-title">andrewmakrides.com</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/andrew-makrides.jpg" alt="Andrew Makrides portfolio homepage with his name, Aspiring CPA title, and a portrait" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type card-type-client">Client &middot; Portfolio site</p>
-                                <h4>Andrew Makrides</h4>
-                                <p>A personal portfolio site built for a college client. Clean, responsive, and designed to present his accounting background well.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://andrewmakrides.com" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Andrew Makrides</span></a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-olive">
-                                <span class="window-title">khairway.com</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image card-image-dark">
-                                <img src="images/khairway.jpg" alt="Khairway homepage with the One Purpose tagline and mountain logo" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type card-type-client">Client &middot; Community site</p>
-                                <h4>Khairway</h4>
-                                <p>A one page site for Khairway, a New York community focused on knowledge, brotherhood and purpose. It has a looping NYC video carousel and direct links into each of their group chats.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://khairway.com" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Khairway</span></a>
-                                    <a href="https://github.com/ismailrehman1/Personal-Projects/tree/main/khairway-website" class="button button-small button-glossy" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> code for Khairway</span></a>
-                                </div>
-                            </div>
-                        </article>
-
-                    </div>
+                    <p class="code-note">// from the first call to launch</p>
                 </div>
 
+                <div class="project-grid">
 
-                <!-- Group 3: static sites and smaller builds -->
-                <div class="project-group">
-                    <div class="group-heading reveal">
-                        <h3><span class="sparkle sparkle-rust" aria-hidden="true">&#10022;</span> Static sites and smaller builds</h3>
-                        <p>Business site concepts and a JavaScript game, built with plain HTML, CSS and JavaScript.</p>
+                    <article class="project-card reveal">
+                        <div class="card-image card-placeholder" role="img" aria-label="SunnahWay placeholder, the store is not live yet">
+                            <span class="placeholder-name">SunnahWay</span>
+                            <span class="placeholder-note">Not live yet</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Client &middot; Shopify store</p>
+                            <h3>SunnahWay</h3>
+                            <p class="card-text">A Shopify store I'm building for a client and getting ready for launch.</p>
+                            <p class="card-stack">Shopify</p>
+                            <p class="card-links card-links-muted">Live link coming at launch</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/andrew-makrides.jpg" alt="Andrew Makrides portfolio homepage with his name, Aspiring CPA title, and a portrait" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Client &middot; Portfolio site</p>
+                            <h3>Andrew Makrides</h3>
+                            <p class="card-text">A personal portfolio site built for a college client. Clean, responsive, and designed to present his accounting background well.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://andrewmakrides.com" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Andrew Makrides</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-image card-image-dark">
+                            <img src="images/khairway.jpg" alt="Khairway homepage with the One Purpose tagline and mountain logo" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Client &middot; Community site</p>
+                            <h3>Khairway</h3>
+                            <p class="card-text">A one page site for Khairway, a New York community focused on knowledge, brotherhood and purpose. It has a looping NYC video carousel and direct links into each of their group chats.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://khairway.com" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Khairway</span> <span aria-hidden="true">&#8599;</span></a>
+                                <a href="https://github.com/ismailrehman1/Personal-Projects/tree/main/khairway-website" class="text-link" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> code for Khairway</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Projects, group 3: static sites and smaller builds -->
+        <section class="section" id="more-builds">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <div>
+                        <p class="eyebrow">More builds</p>
+                        <h2 class="section-title">Static Sites &amp; Smaller Builds</h2>
                     </div>
+                    <p class="code-note">// plain HTML, CSS and JavaScript</p>
+                </div>
 
-                    <div class="project-grid project-grid-three">
+                <div class="project-grid">
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-dark">
-                                <span class="window-title">warren-street.html</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image card-image-dark">
-                                <img src="images/warren-street-barbers.jpg" alt="Warren Street Barbers homepage with the headline Fresh Cuts, No Waiting" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Static site</p>
-                                <h4>Warren Street Barbers</h4>
-                                <p>A barbershop site built around services, pricing, and booking a chair.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://resilient-coders-work.vercel.app/" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Warren Street Barbers</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image card-image-dark">
+                            <img src="images/warren-street-barbers.jpg" alt="Warren Street Barbers homepage with the headline Fresh Cuts, No Waiting" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Business site</p>
+                            <h3>Warren Street Barbers</h3>
+                            <p class="card-text">A barbershop site built around services, pricing, and booking a chair.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://resilient-coders-work.vercel.app/" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Warren Street Barbers</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-dark">
-                                <span class="window-title">marconis.html</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/marconis.jpg" alt="Marconi's Steaks and Hoagies homepage with the headline Philly's Best" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Static site</p>
-                                <h4>Marconi's Steaks &amp; Hoagies</h4>
-                                <p>A South Philly sandwich shop site with a bold menu and straightforward navigation.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://resilient-coders-work-5ymw.vercel.app/" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Marconi's</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/marconis.jpg" alt="Marconi's Steaks and Hoagies homepage with the headline Philly's Best" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Restaurant site</p>
+                            <h3>Marconi's Steaks &amp; Hoagies</h3>
+                            <p class="card-text">A South Philly sandwich shop site with a bold menu and straightforward navigation.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://resilient-coders-work-5ymw.vercel.app/" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Marconi's</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-dark">
-                                <span class="window-title">delancey-bagels.html</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/delancey-bagels.jpg" alt="Delancey Bagels homepage with the headline Hand Rolled, Boiled, Baked over a bagel pattern" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Static site</p>
-                                <h4>Delancey Bagels</h4>
-                                <p>A New York bagel shop site with a warm, welcoming feel and a simple layout.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://delanceys-bagels.vercel.app/" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Delancey Bagels</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/delancey-bagels.jpg" alt="Delancey Bagels homepage with the headline Hand Rolled, Boiled, Baked over a bagel pattern" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Restaurant site</p>
+                            <h3>Delancey Bagels</h3>
+                            <p class="card-text">A New York bagel shop site with a warm, welcoming feel and a simple layout.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://delanceys-bagels.vercel.app/" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Delancey Bagels</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-dark">
-                                <span class="window-title">slack-tide.html</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/slack-tide-lobster-shack.jpg" alt="Slack Tide Lobster Shack homepage with the headline Off the Boat, Onto the Roll" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Static site</p>
-                                <h4>Slack Tide Lobster Shack</h4>
-                                <p>A seafood shack concept in Maine with strong headlines and an easy menu.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://resilient-coders-work-jxto.vercel.app/" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Slack Tide Lobster Shack</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/slack-tide-lobster-shack.jpg" alt="Slack Tide Lobster Shack homepage with the headline Off the Boat, Onto the Roll" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Restaurant site</p>
+                            <h3>Slack Tide Lobster Shack</h3>
+                            <p class="card-text">A seafood shack concept in Maine with strong headlines and an easy menu.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://resilient-coders-work-jxto.vercel.app/" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Slack Tide Lobster Shack</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-dark">
-                                <span class="window-title">two-street.html</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/two-street-water-ice.jpg" alt="Two Street Water Ice homepage with the headline The Coldest Corner in South Philly" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">Static site</p>
-                                <h4>Two Street Water Ice</h4>
-                                <p>A colorful local business site that shows off flavors, sizes, and where to find the stand.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                    <li>JavaScript</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://2street-water-ice.vercel.app/" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Live site<span class="sr-only"> for Two Street Water Ice</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/two-street-water-ice.jpg" alt="Two Street Water Ice homepage with the headline The Coldest Corner in South Philly" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">Business site</p>
+                            <h3>Two Street Water Ice</h3>
+                            <p class="card-text">A colorful local business site that shows off flavors, sizes, and where to find the stand.</p>
+                            <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                            <p class="card-links">
+                                <a href="https://2street-water-ice.vercel.app/" class="text-link" target="_blank" rel="noopener noreferrer">Live<span class="sr-only"> site for Two Street Water Ice</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                        <article class="window project-card reveal">
-                            <div class="window-bar window-bar-dark">
-                                <span class="window-title">matching-cards.js</span>
-                                <span class="window-buttons" aria-hidden="true">
-                                    <span class="window-btn">_</span>
-                                    <span class="window-btn">&#9633;</span>
-                                    <span class="window-btn">&#215;</span>
-                                </span>
-                            </div>
-                            <div class="card-image">
-                                <img src="images/matching-card.jpg" alt="Matching card game board with ten face down cards and a reset button" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="card-body">
-                                <p class="card-type">JavaScript game</p>
-                                <h4>Matching Card Game</h4>
-                                <p>A memory matching game in vanilla JavaScript. Card flip logic, move tracking, and win detection, with no frameworks involved.</p>
-                                <ul class="tag-list tag-list-small" aria-label="Tech stack">
-                                    <li>JavaScript</li>
-                                    <li>HTML</li>
-                                    <li>CSS</li>
-                                </ul>
-                                <div class="card-buttons">
-                                    <a href="https://matching-card-bootcamp.vercel.app" class="button button-small button-primary" target="_blank" rel="noopener noreferrer">Play it<span class="sr-only"> (Matching Card Game)</span></a>
-                                </div>
-                            </div>
-                        </article>
+                    <article class="project-card reveal">
+                        <div class="card-image">
+                            <img src="images/matching-card.jpg" alt="Matching card game board with ten face down cards and a reset button" width="1200" height="750" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-eyebrow">JavaScript game</p>
+                            <h3>Matching Card Game</h3>
+                            <p class="card-text">A memory matching game in vanilla JavaScript. Card flip logic, move tracking, and win detection, with no frameworks involved.</p>
+                            <p class="card-stack">JavaScript &middot; HTML &middot; CSS</p>
+                            <p class="card-links">
+                                <a href="https://matching-card-bootcamp.vercel.app" class="text-link" target="_blank" rel="noopener noreferrer">Play it<span class="sr-only"> (Matching Card Game)</span> <span aria-hidden="true">&#8599;</span></a>
+                            </p>
+                        </div>
+                    </article>
 
-                    </div>
                 </div>
 
             </div>
@@ -695,56 +499,39 @@
 
 
         <!-- Contact -->
-        <section class="section section-alt" id="contact">
-            <div class="container contact-grid">
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-banner reveal">
 
-                <div class="contact-info reveal">
-                    <p class="section-label">// contact</p>
-                    <h2>Let's talk.</h2>
-                    <p class="contact-lead">
-                        Hiring, have a project in mind, or just want to say
-                        hi? Send me a message and I'll get back to you.
-                    </p>
+                    <div class="contact-info">
+                        <p class="eyebrow eyebrow-light">Hiring or have a project?</p>
+                        <h2 class="contact-title">Let's build something that works.</h2>
+                        <p class="contact-lead">
+                            Send me a message and I'll get back to you. You can
+                            also reach me directly here:
+                        </p>
 
-                    <ul class="contact-list">
-                        <li>
-                            <a href="mailto:ismailrehman01@gmail.com" class="contact-link">
+                        <ul class="contact-list">
+                            <li>
                                 <span class="contact-label">Email</span>
-                                <span class="contact-value">ismailrehman01@gmail.com</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/ismail-rehman/" class="contact-link" target="_blank" rel="noopener noreferrer">
+                                <a href="mailto:ismailrehman01@gmail.com">ismailrehman01@gmail.com</a>
+                            </li>
+                            <li>
                                 <span class="contact-label">LinkedIn</span>
-                                <span class="contact-value">linkedin.com/in/ismail-rehman</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/ismailrehman1" class="contact-link" target="_blank" rel="noopener noreferrer">
+                                <a href="https://www.linkedin.com/in/ismail-rehman/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ismail-rehman</a>
+                            </li>
+                            <li>
                                 <span class="contact-label">GitHub</span>
-                                <span class="contact-value">github.com/ismailrehman1</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="tel:+19292399587" class="contact-link">
+                                <a href="https://github.com/ismailrehman1" target="_blank" rel="noopener noreferrer">github.com/ismailrehman1</a>
+                            </li>
+                            <li>
                                 <span class="contact-label">Phone</span>
-                                <span class="contact-value">929 239 9587</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="window reveal">
-                    <div class="window-bar">
-                        <span class="window-title">new_message.txt</span>
-                        <span class="window-buttons" aria-hidden="true">
-                            <span class="window-btn">_</span>
-                            <span class="window-btn">&#9633;</span>
-                            <span class="window-btn">&#215;</span>
-                        </span>
+                                <a href="tel:+19292399587">929 239 9587</a>
+                            </li>
+                        </ul>
                     </div>
 
-                    <div class="window-body">
+                    <div class="form-card">
                         <!-- Netlify picks this form up automatically on deploy -->
                         <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
                             <input type="hidden" name="form-name" value="contact">
@@ -773,13 +560,13 @@
                                 <textarea name="message" id="message" rows="5" required></textarea>
                             </div>
 
-                            <button type="submit" id="submit-button" class="button button-primary button-full">Send message</button>
+                            <button type="submit" id="submit-button" class="button button-terracotta button-full">Send message</button>
 
                             <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                         </form>
                     </div>
-                </div>
 
+                </div>
             </div>
         </section>
 
@@ -790,7 +577,7 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p class="footer-name">
-                <span class="prompt-symbol">&gt;</span>
+                <span class="footer-logo"><span class="logo-bracket">&lt;</span>MI<span class="logo-slash"> /</span><span class="logo-bracket">&gt;</span></span>
                 &copy; <span id="year">2026</span> Muhammad Ismail. Built by hand with HTML, CSS and JavaScript.
             </p>
 
@@ -799,6 +586,7 @@
                 <li><a href="https://www.linkedin.com/in/ismail-rehman/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                 <li><a href="https://x.com/ismailrehm32250" target="_blank" rel="noopener noreferrer">X</a></li>
                 <li><a href="mailto:ismailrehman01@gmail.com">Email</a></li>
+                <li><a href="#home">Back to top</a></li>
             </ul>
         </div>
     </footer>
